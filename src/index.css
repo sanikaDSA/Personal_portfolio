@@ -1,0 +1,44 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Bricolage Grotesque", ui-sans-serif, system-ui, sans-serif;
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, SFMono-Regular, Menlo, monospace;
+  --font-handwriting: "Caveat", cursive;
+
+  --color-canvas: #F3EDFF;
+  --color-surface: #FFFFFF;
+  --color-ink: #17142F;
+  --color-ink-muted: #463D6E;
+  --color-primary: #542BC5;
+  --color-deep: #302078;
+  --color-navy: #11102F;
+  --color-lavender: #B49AFB;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-canvas);
+    color: var(--color-ink);
+    scroll-padding-top: 5rem;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+}
+
+.font-handwriting {
+  font-family: var(--font-handwriting);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
